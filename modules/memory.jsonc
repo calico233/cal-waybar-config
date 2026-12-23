@@ -1,0 +1,8 @@
+{
+    "memory": {
+        "interval": 3,
+        "format": "{}% ",
+        "max-length": 10,
+        "on-click": "kitty -e htop"
+    }
+}

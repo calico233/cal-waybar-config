@@ -1,0 +1,13 @@
+{
+    "custom/recorder": {
+        "exec": "~/.config/waybar/scripts/record-status.sh",
+        "return-type": "json",
+        "interval": 1,
+        "signal": 8,
+        "format": "{}",
+        "max-length": 25,
+        "on-click": "~/.config/waybar/scripts/record.sh",
+        "on-click-right": "~/.config/waybar/scripts/record.sh -area",
+        "on-click-middle": "obs"
+    }
+}

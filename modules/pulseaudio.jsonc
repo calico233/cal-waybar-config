@@ -1,0 +1,11 @@
+{
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-muted": "",
+        "format-icons": {
+            "default": ["", "", "", ""]
+        },
+        "scroll-step": 3,
+        "on-click": "pavucontrol"
+    }
+}

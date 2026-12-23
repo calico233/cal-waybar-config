@@ -1,0 +1,12 @@
+{
+    "custom/colorpicker": {
+        "format": "󱏜",
+        // "image-path": "/home/cal/Pictures/cute_arl.jpg", 这样可以加载图片，注意必须是绝对路径
+        // "icon-size": 20,
+        "tooltip-format": "左键: rgb(r, g, b)\n右键: #aabbcc\n中键: all",
+        "on-click": "~/.config/waybar/scripts/colorpicker.sh -l",
+        "on-click-right": "~/.config/waybar/scripts/colorpicker.sh -r",
+        "on-click-middle": "~/.config/waybar/scripts/colorpicker.sh -m",
+        "on-scroll-up": "pkill -SIGUSR2 waybar"
+    }
+}

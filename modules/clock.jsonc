@@ -1,0 +1,11 @@
+{
+    "clock": {
+        "format": "⏰ {:%m.%d-%a %H:%M}", /* 12.06-Wed 00:01 */
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "format": {
+                "today": "<span color='#75f1fa'><b>{}</b></span>"
+            }
+        }
+    }
+}

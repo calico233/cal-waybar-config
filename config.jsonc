@@ -1,0 +1,22 @@
+{
+    "layer": "top",
+
+	"include": [
+		"~/.config/waybar/modules/custom/*.jsonc",
+		// "~/.config/waybar/modules/hyprland/*.jsonc",
+		// "~/.config/waybar/modules/optional/*.jsonc",
+		"~/.config/waybar/modules/*.jsonc"
+	],
+
+    "modules-left": ["niri/workspaces"],
+    // "modules-left": ["niri/workspaces", "niri/submap"],
+    "modules-center": ["custom/recorder", "custom/colorpicker", "clock"],
+    "modules-right": ["tray", "backlight",  "pulseaudio", "battery", "cpu", "memory" /*, network 和 bluetooth 这里我用 tray 自带的*/],
+
+    "niri/window": {
+        "max-length": 50
+    }
+
+}
+
+

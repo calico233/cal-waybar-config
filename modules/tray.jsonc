@@ -1,0 +1,14 @@
+{
+    "tray": {
+        "icon-size": 24,
+        "spacing": 10,
+        "icons": {
+            "blueman": "bluetooth",
+            "dropbox-client-*": "dropbox"
+        },
+        "orders": {
+            "wechat": 99
+        },
+        "tooltip": false
+    }
+}
